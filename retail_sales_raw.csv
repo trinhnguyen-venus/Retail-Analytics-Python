@@ -1,0 +1,201 @@
+Order ID,Order Date,Customer Name,Customer Age,Product Name,Product Category,Quantity,Unit Price,Total Price,Payment Method,City,Country
+1,2025/01/20,Peter,,Mouse,electronics,999,100 USD,300 USD,Card,Da Nang,Vietnam
+2,01/05/2025,Mai ,,Mouse,Electronics,2,100 USD,1000,cash,Da Nang,Vietnam
+3,2025/01/21,Unknown  ,,Mouse,Tech,1,"1,200",500,Card,Hue,Vietnam
+4,01/07/2025,Mai  ,,Laptop,Electronics,2,100 USD,300 USD,Card,N/A,Vietnam
+5,2025/01/27,Unknown ,,Laptop,Tech,3,100,"2,500",cash,Ho Chi Minh,Vietnam
+6,01/05/2025,###,57,Mouse,electronics,1,100 USD,300 USD,cash,Hue,Vietnam
+7,01/02/2025,N/A ,,Laptop,electronics,5,200,"2,500",Cash,Hanoi,Vietnam
+8,01/06/2025,### ,54,Keyboard,Electronics,999,500,2500,Cash,Hanoi,Vietnam
+9,2025-01-06,###,20,Keyboard,electronics,1,100 USD,"2,500",CASH,unknown,Vietnam
+10,01/04/2025,David  ,43,Laptop,ELECTRONICS,999,200,1000,Cash,Hanoi,Vietnam
+11,2025-01-02,David ,38,Keyboard,ELECTRONICS,999,100 USD,1000,Card,N/A,Vietnam
+12,2025/01/25,###  ,,Phone,,3,100 USD,500,Cash,Da Nang,Vietnam
+13,2025/01/22,Mai,51,Laptop,electronics,5,500,2500,Cash,Da Nang,Vietnam
+14,2025/01/15,David ,,Headphones,electronics,2,200,500,Cash,Hanoi,Vietnam
+15,2025/01/21,David  ,,Camera,ELECTRONICS,2,200,2500,CASH,unknown,Vietnam
+16,01/07/2025,Maria ,45,Headphones,Electronics,999,"1,200","2,500",CASH,unknown,Vietnam
+17,2025/01/17,Unknown  ,26,Camera,Tech,2,100,2500,CASH,N/A,Vietnam
+18,01/06/2025,###,,Keyboard,Electronics,5,200,2500,CASH,N/A,Vietnam
+19,2025/01/23,Linh  ,30,Headphones,,3,"1,200",500,Card,Da Nang,Vietnam
+20,2025-01-07,Unknown ,,Phone,Tech,999,200,2500,CASH,unknown,Vietnam
+21,2025/01/28,David,20,Phone,Electronics,5,200,500,cash,Hue,Vietnam
+22,2025/01/22,N/A ,,Phone,Tech,999,100 USD,300 USD,cash,Hue,Vietnam
+23,01/08/2025,Maria,44,Mouse,electronics,2,100 USD,300 USD,Card,Hue,Vietnam
+24,01/09/2025,Linh  ,,Keyboard,Tech,2,1200,"2,500",cash,unknown,Vietnam
+25,2025/01/19,Ana  ,32,Phone,Electronics,2,"1,200",500,Cash,N/A,Vietnam
+26,2025/01/16,###,,Headphones,Electronics,2,100,500,Cash,Hanoi,Vietnam
+27,2025/01/23,Maria  ,,Mouse,electronics,1,100 USD,500,cash,unknown,Vietnam
+28,2025-01-05,Linh ,,Phone,,1,500,300 USD,CASH,Da Nang,Vietnam
+29,2025-01-01,David  ,,Keyboard,Electronics,10,100 USD,300 USD,CASH,Da Nang,Vietnam
+30,2025/01/22,John ,,Phone,Electronics,1,100,300 USD,cash,Ho Chi Minh,Vietnam
+31,2025-01-03,N/A,,Headphones,electronics,5,500,2500,Card,N/A,Vietnam
+32,2025/01/22,Maria ,,Phone,,2,500,300 USD,Cash,unknown,Vietnam
+33,2025-01-02,N/A ,,Headphones,ELECTRONICS,100,100 USD,"2,500",Card,Hue,Vietnam
+34,2025/01/20,Maria  ,39,Keyboard,ELECTRONICS,3,500,500,Card,Da Nang,Vietnam
+35,2025-01-02,Ana,,Laptop,ELECTRONICS,3,100,"2,500",CASH,Da Nang,Vietnam
+36,2025/01/21,Peter,52,Laptop,Electronics,999,500,500,Cash,N/A,Vietnam
+37,2025/01/13,Maria  ,,Camera,electronics,2,200,1000,CASH,N/A,Vietnam
+38,2025-01-02,David ,,Mouse,electronics,1,200,2500,Card,Hanoi,Vietnam
+39,2025-01-01,Linh,40,Headphones,electronics,5,500,2500,cash,unknown,Vietnam
+40,01/03/2025,Mai ,,Phone,,5,100,1000,Card,Da Nang,Vietnam
+41,2025-01-08,Linh ,57,Phone,Electronics,1,1200,2500,Cash,Hanoi,Vietnam
+42,2025-01-09,John,43,Phone,Electronics,100,100 USD,500,Cash,unknown,Vietnam
+43,01/04/2025,John ,,Phone,Tech,5,100,2500,Cash,Ho Chi Minh,Vietnam
+44,01/01/2025,N/A,,Phone,electronics,2,"1,200",300 USD,CASH,N/A,Vietnam
+45,2025-01-05,Mai  ,,Keyboard,,100,100,300 USD,Card,unknown,Vietnam
+46,2025/01/27,N/A ,,Keyboard,,10,100 USD,300 USD,cash,Da Nang,Vietnam
+47,2025/01/22,Linh,19,Headphones,ELECTRONICS,3,1200,1000,CASH,N/A,Vietnam
+48,01/01/2025,Maria  ,,Phone,Tech,10,100,"2,500",CASH,Ho Chi Minh,Vietnam
+49,2025/01/15,John,46,Laptop,Tech,10,200,"2,500",Card,N/A,Vietnam
+50,01/09/2025,Ana,,Keyboard,ELECTRONICS,2,"1,200",2500,cash,unknown,Vietnam
+51,2025-01-09,Mai,50,Keyboard,Tech,3,100,500,Card,Da Nang,Vietnam
+52,2025/01/20,Peter  ,,Keyboard,,100,100,2500,CASH,N/A,Vietnam
+53,01/09/2025,Linh,,Headphones,,10,200,"2,500",CASH,N/A,Vietnam
+54,2025-01-02,Unknown,,Keyboard,ELECTRONICS,3,500,"2,500",CASH,Hue,Vietnam
+55,2025-01-06,Mai  ,52,Laptop,,100,1200,500,CASH,Ho Chi Minh,Vietnam
+56,2025/01/19,### ,,Phone,ELECTRONICS,2,100 USD,"2,500",cash,Ho Chi Minh,Vietnam
+57,2025-01-01,Mai ,29,Headphones,electronics,2,100 USD,500,Cash,Ho Chi Minh,Vietnam
+58,2025-01-01,Unknown ,,Keyboard,,2,100 USD,1000,Cash,N/A,Vietnam
+59,01/01/2025,Unknown  ,,Phone,,5,500,300 USD,Card,Da Nang,Vietnam
+60,01/05/2025,Peter ,21,Mouse,Tech,10,100,300 USD,Card,Ho Chi Minh,Vietnam
+61,2025-01-03,Ana  ,,Headphones,electronics,3,200,"2,500",cash,Hanoi,Vietnam
+62,2025-01-05,Ana ,36,Headphones,ELECTRONICS,10,200,300 USD,Cash,unknown,Vietnam
+63,01/04/2025,John  ,,Keyboard,ELECTRONICS,100,200,"2,500",Cash,Hanoi,Vietnam
+64,01/07/2025,Peter,45,Camera,,100,"1,200",500,Card,Ho Chi Minh,Vietnam
+65,2025/01/17,Mai  ,44,Keyboard,Electronics,5,1200,"2,500",cash,N/A,Vietnam
+66,2025-01-09,Maria ,,Phone,Electronics,999,100,300 USD,Cash,unknown,Vietnam
+67,2025-01-01,Peter  ,,Keyboard,electronics,10,500,"2,500",Card,Da Nang,Vietnam
+68,01/04/2025,Unknown,,Keyboard,,2,1200,300 USD,CASH,Da Nang,Vietnam
+69,2025-01-09,Maria,,Phone,,999,"1,200",500,Cash,Hue,Vietnam
+70,2025-01-04,Unknown,,Laptop,ELECTRONICS,2,100 USD,300 USD,cash,Ho Chi Minh,Vietnam
+71,01/03/2025,Unknown  ,,Phone,Tech,3,"1,200",1000,Cash,unknown,Vietnam
+72,2025/01/28,Unknown ,,Keyboard,Tech,2,"1,200",1000,CASH,Ho Chi Minh,Vietnam
+73,2025-01-05,Peter,,Laptop,Electronics,5,200,500,Card,Hanoi,Vietnam
+74,2025/01/25,David ,,Keyboard,Electronics,999,200,500,Cash,unknown,Vietnam
+75,01/02/2025,Peter ,42,Camera,electronics,1,500,2500,cash,unknown,Vietnam
+76,2025/01/15,###  ,,Mouse,electronics,2,100 USD,1000,Card,Da Nang,Vietnam
+77,01/05/2025,Mai,,Headphones,electronics,1,100,2500,cash,Da Nang,Vietnam
+78,2025-01-07,Linh ,,Camera,Tech,10,200,2500,Cash,Da Nang,Vietnam
+79,01/04/2025,Ana ,,Laptop,Tech,100,200,1000,cash,unknown,Vietnam
+80,2025/01/17,N/A  ,25,Mouse,ELECTRONICS,2,100,1000,CASH,N/A,Vietnam
+81,2025/01/28,Unknown  ,,Headphones,,2,1200,1000,Card,Da Nang,Vietnam
+82,2025/01/27,N/A ,,Mouse,electronics,100,100 USD,300 USD,Cash,Ho Chi Minh,Vietnam
+83,2025-01-07,Peter,51,Headphones,ELECTRONICS,10,100,1000,Cash,Ho Chi Minh,Vietnam
+84,2025-01-02,###,,Camera,electronics,5,"1,200",1000,Card,Da Nang,Vietnam
+85,2025-01-06,David ,24,Phone,ELECTRONICS,10,"1,200",500,Card,N/A,Vietnam
+86,2025-01-01,Unknown  ,,Phone,Tech,100,100,300 USD,Card,Ho Chi Minh,Vietnam
+87,2025/01/18,Maria  ,,Mouse,,100,1200,300 USD,Cash,unknown,Vietnam
+88,2025/01/14,Linh,,Headphones,,999,100,300 USD,Card,Ho Chi Minh,Vietnam
+89,01/04/2025,N/A,,Keyboard,electronics,10,"1,200",300 USD,Card,Ho Chi Minh,Vietnam
+90,2025/01/14,Unknown ,,Mouse,electronics,5,500,"2,500",CASH,N/A,Vietnam
+91,01/07/2025,Ana ,,Mouse,Electronics,10,200,1000,CASH,Hue,Vietnam
+92,01/03/2025,Unknown  ,,Headphones,Electronics,5,500,2500,CASH,Hanoi,Vietnam
+93,01/06/2025,Mai,47,Laptop,ELECTRONICS,10,200,500,Cash,Ho Chi Minh,Vietnam
+94,01/02/2025,David ,,Laptop,electronics,3,500,500,cash,unknown,Vietnam
+95,2025-01-01,Ana,,Camera,electronics,10,200,"2,500",Cash,N/A,Vietnam
+96,01/04/2025,David,,Keyboard,Tech,10,500,2500,cash,Hanoi,Vietnam
+97,2025/01/20,Maria,,Phone,electronics,1,"1,200","2,500",Card,Hanoi,Vietnam
+98,01/01/2025,Unknown,39,Headphones,Electronics,999,100 USD,300 USD,Card,N/A,Vietnam
+99,2025/01/10,Mai,,Headphones,Electronics,1,100 USD,300 USD,Card,Da Nang,Vietnam
+100,01/04/2025,N/A  ,,Keyboard,Electronics,3,200,1000,Cash,Da Nang,Vietnam
+101,01/01/2025,N/A  ,58,Laptop,ELECTRONICS,999,500,300 USD,Card,Da Nang,Vietnam
+102,01/01/2025,Maria,46,Mouse,electronics,999,100,2500,cash,N/A,Vietnam
+103,2025-01-03,John ,,Phone,,999,"1,200","2,500",CASH,unknown,Vietnam
+104,01/09/2025,Mai ,,Laptop,Electronics,999,200,"2,500",CASH,N/A,Vietnam
+105,2025/01/20,David ,20,Headphones,,100,100,"2,500",Card,Hue,Vietnam
+106,01/05/2025,N/A ,36,Mouse,Electronics,999,"1,200",500,CASH,Hanoi,Vietnam
+107,2025-01-09,Mai,37,Keyboard,Tech,1,100 USD,500,CASH,Da Nang,Vietnam
+108,2025/01/24,Peter,55,Mouse,Tech,3,100 USD,300 USD,Cash,Ho Chi Minh,Vietnam
+109,01/04/2025,Mai  ,41,Laptop,,2,500,300 USD,cash,Hue,Vietnam
+110,2025-01-09,N/A ,52,Keyboard,electronics,10,500,1000,Cash,Hue,Vietnam
+111,2025-01-07,Maria,,Headphones,electronics,999,200,1000,cash,N/A,Vietnam
+112,2025-01-01,John,,Keyboard,,1,500,2500,Card,N/A,Vietnam
+113,2025/01/19,### ,,Mouse,Tech,10,500,2500,Cash,Da Nang,Vietnam
+114,2025/01/28,Linh,,Headphones,Electronics,2,100 USD,2500,cash,Ho Chi Minh,Vietnam
+115,2025-01-09,N/A ,,Headphones,Electronics,10,1200,"2,500",Card,unknown,Vietnam
+116,01/01/2025,N/A,43,Mouse,electronics,100,100,500,Card,Hanoi,Vietnam
+117,2025/01/21,###,,Headphones,,5,100 USD,300 USD,cash,unknown,Vietnam
+118,2025-01-02,Mai  ,30,Mouse,ELECTRONICS,10,200,2500,CASH,Ho Chi Minh,Vietnam
+119,2025-01-06,N/A,,Headphones,Tech,5,100,2500,Cash,Ho Chi Minh,Vietnam
+120,2025-01-05,Linh  ,,Laptop,Tech,10,100 USD,2500,CASH,unknown,Vietnam
+121,2025/01/25,Unknown ,,Keyboard,,10,100 USD,300 USD,Cash,Hue,Vietnam
+122,01/06/2025,Linh,,Laptop,Electronics,2,100 USD,500,CASH,Da Nang,Vietnam
+123,2025/01/24,Linh,,Phone,electronics,10,200,"2,500",cash,Hanoi,Vietnam
+124,2025/01/17,Ana ,52,Phone,electronics,5,200,"2,500",Card,Ho Chi Minh,Vietnam
+125,2025/01/27,Mai  ,,Laptop,,10,500,2500,cash,unknown,Vietnam
+126,2025/01/16,Mai,,Keyboard,Tech,999,500,500,CASH,unknown,Vietnam
+127,2025-01-07,Ana,44,Phone,,2,200,"2,500",Cash,Da Nang,Vietnam
+128,2025/01/17,Mai,,Headphones,Electronics,2,1200,2500,Cash,unknown,Vietnam
+129,2025/01/22,Ana  ,38,Camera,ELECTRONICS,5,500,300 USD,cash,Hue,Vietnam
+130,01/02/2025,Maria,31,Keyboard,ELECTRONICS,100,1200,300 USD,CASH,Hanoi,Vietnam
+131,01/05/2025,N/A,58,Headphones,,3,1200,2500,Card,Da Nang,Vietnam
+132,2025/01/14,David,,Laptop,Electronics,5,200,1000,cash,unknown,Vietnam
+133,2025-01-06,David,,Mouse,electronics,100,200,500,Cash,Hanoi,Vietnam
+134,2025-01-08,Linh  ,,Laptop,ELECTRONICS,999,"1,200","2,500",cash,Da Nang,Vietnam
+135,2025-01-06,N/A ,,Laptop,Tech,5,100 USD,300 USD,cash,Ho Chi Minh,Vietnam
+136,2025-01-07,Maria,,Mouse,Tech,100,500,1000,Card,N/A,Vietnam
+137,01/08/2025,Linh ,28,Laptop,Electronics,2,"1,200","2,500",cash,unknown,Vietnam
+138,2025/01/18,Peter,,Laptop,Tech,2,"1,200",500,CASH,unknown,Vietnam
+139,2025/01/19,David ,,Camera,Tech,3,1200,300 USD,cash,Da Nang,Vietnam
+140,2025-01-02,Mai ,44,Laptop,ELECTRONICS,1,"1,200",500,CASH,Ho Chi Minh,Vietnam
+141,2025/01/23,Peter ,,Laptop,Electronics,5,200,1000,CASH,Hanoi,Vietnam
+142,01/03/2025,Peter ,,Laptop,,999,200,2500,Cash,unknown,Vietnam
+143,2025-01-09,Mai ,52,Phone,,1,500,1000,Card,Da Nang,Vietnam
+144,2025-01-01,###,,Camera,Electronics,2,1200,300 USD,cash,Hue,Vietnam
+145,2025/01/21,David  ,,Camera,ELECTRONICS,3,200,1000,Card,Hue,Vietnam
+146,2025/01/22,Maria,,Camera,Tech,999,500,300 USD,cash,unknown,Vietnam
+147,2025-01-06,Linh ,,Camera,Tech,100,100,500,Card,Da Nang,Vietnam
+148,2025-01-05,Ana,,Camera,electronics,2,200,300 USD,CASH,N/A,Vietnam
+149,2025/01/24,Mai  ,42,Camera,ELECTRONICS,2,100,300 USD,Card,Da Nang,Vietnam
+150,01/04/2025,Ana  ,,Camera,Electronics,2,500,500,CASH,Hue,Vietnam
+151,2025-01-04,Mai  ,,Camera,Electronics,5,100,2500,Cash,Ho Chi Minh,Vietnam
+152,2025/01/12,Peter  ,60,Headphones,,5,100 USD,"2,500",Cash,Hue,Vietnam
+153,2025-01-09,Peter  ,,Camera,electronics,1,500,2500,Card,Ho Chi Minh,Vietnam
+154,2025/01/12,Ana  ,45,Camera,Electronics,3,500,500,cash,Hanoi,Vietnam
+155,01/02/2025,John  ,,Mouse,Electronics,100,"1,200","2,500",CASH,Hue,Vietnam
+156,2025/01/19,Ana,,Laptop,,100,200,"2,500",CASH,Da Nang,Vietnam
+157,01/08/2025,David ,,Mouse,electronics,999,"1,200",2500,Cash,Da Nang,Vietnam
+158,2025/01/17,Linh,,Laptop,Tech,3,1200,"2,500",cash,Hue,Vietnam
+159,01/04/2025,Ana  ,,Laptop,ELECTRONICS,100,1200,500,Card,Hanoi,Vietnam
+160,2025-01-01,Maria ,,Laptop,ELECTRONICS,1,200,1000,Cash,unknown,Vietnam
+161,2025-01-09,Mai ,,Camera,Tech,3,500,2500,CASH,Ho Chi Minh,Vietnam
+162,2025/01/25,N/A ,,Phone,Tech,1,100 USD,1000,cash,Hanoi,Vietnam
+163,01/02/2025,Peter ,53,Phone,ELECTRONICS,5,100 USD,300 USD,Cash,Ho Chi Minh,Vietnam
+164,01/05/2025,N/A,,Mouse,electronics,1,"1,200",500,CASH,Ho Chi Minh,Vietnam
+165,2025/01/17,###  ,,Camera,Tech,1,1200,500,cash,Hanoi,Vietnam
+166,01/02/2025,Unknown  ,,Laptop,electronics,100,500,300 USD,cash,Da Nang,Vietnam
+167,2025/01/10,Unknown,,Keyboard,electronics,2,500,500,Card,Hanoi,Vietnam
+168,2025/01/22,Linh ,,Headphones,Tech,10,200,300 USD,Cash,Ho Chi Minh,Vietnam
+169,2025/01/22,Peter  ,33,Laptop,electronics,3,500,"2,500",CASH,Hanoi,Vietnam
+170,2025-01-02,Unknown  ,,Camera,,5,100,500,CASH,Hanoi,Vietnam
+171,2025/01/28,John  ,30,Keyboard,Tech,2,500,300 USD,Cash,N/A,Vietnam
+172,2025/01/17,Ana ,,Keyboard,Tech,2,100 USD,300 USD,Card,Hue,Vietnam
+173,2025/01/23,Unknown  ,,Headphones,ELECTRONICS,2,100,300 USD,CASH,unknown,Vietnam
+174,01/04/2025,Linh,,Keyboard,Tech,3,"1,200",1000,cash,Hue,Vietnam
+175,01/07/2025,N/A  ,29,Laptop,Electronics,1,200,1000,CASH,Hue,Vietnam
+176,01/09/2025,Ana ,,Mouse,,10,1200,"2,500",CASH,unknown,Vietnam
+177,2025-01-06,Ana ,23,Mouse,electronics,3,"1,200",1000,Cash,N/A,Vietnam
+178,01/08/2025,Linh  ,30,Keyboard,electronics,10,500,300 USD,Cash,Hue,Vietnam
+179,01/03/2025,David  ,45,Phone,ELECTRONICS,5,"1,200",500,Cash,N/A,Vietnam
+180,01/08/2025,John  ,,Laptop,Electronics,1,1200,2500,CASH,N/A,Vietnam
+181,2025-01-09,Mai  ,,Phone,electronics,100,"1,200","2,500",Cash,Da Nang,Vietnam
+182,2025/01/11,Peter ,,Laptop,Tech,1,200,"2,500",cash,Hue,Vietnam
+183,01/01/2025,Unknown  ,,Laptop,Tech,3,100,500,Card,Da Nang,Vietnam
+184,2025/01/26,Ana ,59,Laptop,electronics,10,"1,200",300 USD,CASH,Hue,Vietnam
+185,2025/01/12,Unknown ,31,Mouse,ELECTRONICS,100,500,500,Card,Hanoi,Vietnam
+186,01/06/2025,Ana,,Camera,Tech,1,100 USD,300 USD,cash,N/A,Vietnam
+187,2025/01/19,Maria  ,,Laptop,electronics,3,1200,500,cash,unknown,Vietnam
+188,2025/01/10,Maria  ,38,Phone,Electronics,1,1200,500,CASH,Hanoi,Vietnam
+189,2025/01/21,Maria,,Headphones,ELECTRONICS,999,1200,500,CASH,Hue,Vietnam
+190,2025-01-01,N/A  ,35,Camera,,2,"1,200","2,500",cash,Hanoi,Vietnam
+191,2025-01-08,Maria,,Mouse,Electronics,5,"1,200",500,Card,Da Nang,Vietnam
+192,01/08/2025,Ana,,Headphones,Tech,3,200,"2,500",CASH,Hanoi,Vietnam
+193,2025-01-07,Peter ,57,Headphones,,999,1200,1000,Cash,Ho Chi Minh,Vietnam
+194,2025-01-09,Ana,,Camera,Tech,999,100 USD,1000,cash,Ho Chi Minh,Vietnam
+195,2025-01-03,Maria  ,,Phone,electronics,1,100 USD,2500,cash,Ho Chi Minh,Vietnam
+196,2025/01/19,Ana  ,,Phone,,999,"1,200",2500,Card,Da Nang,Vietnam
+197,01/05/2025,Peter ,,Mouse,Electronics,1,100 USD,500,Cash,unknown,Vietnam
+198,2025-01-01,Linh,27,Camera,Electronics,999,200,500,Card,Hanoi,Vietnam
+199,2025/01/27,N/A  ,,Keyboard,ELECTRONICS,1,200,2500,Card,Hanoi,Vietnam
+200,2025/01/27,Peter,,Headphones,Electronics,100,100 USD,500,Card,Hue,Vietnam
