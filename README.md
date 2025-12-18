@@ -2,10 +2,10 @@
 
 ## 1. Project Context
 
-This project analyzes retail transaction data to understand sales performance, product demand, and customer behavior.
+This project analyzes retail transaction data to understand sales performance, product demand, and customer value.
 
-The dataset contains raw order-level records with inconsistencies in formatting, missing values, and revenue calculation issues.
-The objective is to clean the data, analyze key performance patterns, and extract actionable business insights.
+The dataset contains raw order-level records with inconsistent formatting and revenue calculation issues.
+The analysis focuses on cleaning the data, identifying key performance patterns, and translating findings into practical business insights.
 
 ## 2. Business Objectives
 
@@ -17,11 +17,11 @@ The objective is to clean the data, analyze key performance patterns, and extrac
 
 ## 3. Business Questions
 
-- How is revenue distributed over time?
-- Which products and product categories drive the most revenue?
-- How does sales performance vary across locations?
-- Who are the most valuable customers?
-- How can customers be segmented based on purchasing behavior?
+1. How is revenue distributed over time?
+2. Which products and product categories drive the most revenue?
+3. Is revenue concentrated in a small set of products or customers?
+4. Who are the most valuable customers?
+5. How can customers be segmented based on purchasing behavior?
 
 ## 4. Analytical Approach
 
