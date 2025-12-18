@@ -25,74 +25,78 @@ The analysis focuses on cleaning the data, identifying key performance patterns,
 
 ## 4. Analytical Approach
 
-The analysis follows a structured workflow:
+TThe analysis follows a business-focused workflow:
 
-- Clean and standardize raw transactional data
+- Clean and standardize raw transaction data
 - Validate and correct revenue calculations
-- Analyze revenue trends, product performance, and geographic distribution
-- Segment customers using the RFM (Recency, Frequency, Monetary) model
-- Visualize key patterns to support insights
+- Analyze revenue trends and product performance
+- Evaluate category-level contribution
+- Segment customers using the RFM (Recency, Frequency, Monetary) framework
+
+The goal is to understand where performance comes from and where risks exist.
 
 
 ## 5. Key Insights
 
-### 5.1 Revenue Over Time
+### 5.1 Revenue is highly concentrated in a single period
 
-**Observation:**
-- January 2025 generated approximately **11.58 million**, accounting for nearly **68% of total revenue**.
-- Revenue dropped significantly after January and remained relatively stable at a much lower level in subsequent months.
+- January 2025 accounts for approximately **68% of total revenue**.
+- Revenue drops sharply after January and remains relatively low in subsequent months.
 
 **Insight:**
-- Revenue is highly concentrated in a single month, suggesting potential **seasonal demand**, **bulk purchasing**, or **data imbalance**.
-- January should be analyzed separately when evaluating long-term performance trends to avoid misleading conclusions.
+
+Revenue performance is heavily driven by a single period, suggesting **seasonality, bulk purchasing, or data imbalance**.
+January should be evaluated separately when assessing long-term trends.
 
 ![Revenue Over Time](Images/revenue_over_time.png)
 
 
-### 5.2 Product Performance
+### 5.2 A small number of products drive most revenue
 
-**Observation:**
-
-- Phones, Headphones, and Laptops generate the highest revenue, each exceeding 3 million.
-- These products also show consistently high quantities sold, indicating strong and stable demand.
-- Camera generates the lowest revenue and quantity among all products.
+- Phones, Headphones, and Laptops generate the highest revenue and volume.
+- Several products contribute minimally to total sales.
 
 **Insight:**
 
-- Top-performing products combine high demand and high revenue, making them core revenue drivers.
-- Business performance relies heavily on a small set of products, increasing dependency risk.
-- Lower-performing products such as Camera may require repositioning, bundling, or promotional support to improve contribution.
+The business depends heavily on a limited product set, increasing product concentration risk.
 
 ![Product Performance](Images/top_products.png)
 
 
-### 5.3 Revenue by Category
+### 5.3 Category-level imbalance increases dependency risk
 
-**Observation:**
-- Electronics account for more than 60% of total revenue, far exceeding other categories.
-- Accessories contribute a meaningful secondary share, while Tech products generate minimal revenue.
+- Electronics account for more than 60% of total revenue.
+- Accessories provide a meaningful secondary contribution.
+- Other categories play a minor role.
 
 **Insight:**
-- Heavy reliance on Electronics increases business risk if demand declines.
-- Accessories present cross-selling opportunities.
+
+Heavy reliance on a single category exposes the business to demand shocks, while Accessories offer cross-selling potential.
 
 ![Revenue by Category](Images/revenue_by_category.png)
 
 
-### 5.4 Customer Segmentation (RFM)
-Customers are segmented into Champions, Loyal Customers, Potential Loyalists, At Risk, and Hibernating groups.  
-A small number of high-value customers generate a disproportionate share of total revenue, making retention a key business priority.
+### 5.4 Customer value is highly uneven
+
+- A small group of customers generates a disproportionate share of revenue.
+- RFM segmentation identifies clear groups such as Champions, Loyal, At Risk, and Hibernating customers.
+
+**Insight:**
+
+Customer retention should focus on high-value segments, while targeted actions are needed for disengaged customers.
 
 ![Customer Segmentation](Images/rfm_segmentation.png)
 
 
 ## 6. Recommendations
 
-- Analyze January sales separately to avoid skewing long-term performance trends.
-- Prioritize inventory planning and promotions for core products with both high demand and high revenue impact.
-- Leverage Accessories as cross-selling opportunities alongside top Electronics products.
-- Improve data collection for customer location to enable more targeted regional strategies.
-- Focus retention efforts on Champions and Loyal Customers, while developing re-engagement campaigns for At Risk and Hibernating segments.
+Based on the analysis:
+
+- Separate January sales when evaluating long-term performance trends.
+- Prioritize inventory and promotion for core revenue-driving products.
+- Reduce dependency on Electronics by strengthening cross-category strategies.
+- Focus retention efforts on high-value customer segments.
+- Design re-engagement strategies for declining customer groups.
 
 ## Files Included
 
